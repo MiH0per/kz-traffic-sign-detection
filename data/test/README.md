@@ -19,3 +19,11 @@ and EXIF metadata (including GPS) was removed. Images were downscaled to max 204
 with `scripts/resize_test.py`. Original photos are not published.
 
 This test set was committed and tagged `test-set-v1` before any model training.
+
+## Changelog
+- v1 (tag `test-set-v1`): original labels, frozen before training.
+- v1.1 (tag `test-set-v1.1`): label errors found during error analysis were corrected.
+  The labeling rules were not changed. Wrong class: IMG_20261215_144452 (crossing -> parking),
+  IMG_20261216_095642 (parking -> crossing). Missed signs added: IMG_20261215_143748 (crossing),
+  IMG_20261216_160524 (parking), IMG_20261216_100500 (crossing).
+  Results are reported on both versions.
