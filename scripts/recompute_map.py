@@ -7,7 +7,7 @@ Inputs:
     (needed only for their width and height).
 
 Examples:
-  # mAP@0.5 of one run on the current test labels (v1.1)
+  # mAP@0.5 of one run on the current test labels (v1)
   python scripts/recompute_map.py --pred predictions/baseline_s0.csv
 
   # all runs at once, also at IoU 0.3
