@@ -1,0 +1,16 @@
+run,config,conf,val_F1,test_P,test_R,test_F1,false_alarms_per_negative
+baseline_noflip_s0,baseline_noflip,0.25,0.858,0.811,0.735,0.771,0.18
+baseline_noflip_s1,baseline_noflip,0.35,0.855,0.757,0.667,0.709,0.09
+baseline_noflip_s2,baseline_noflip,0.3,0.856,0.75,0.667,0.706,0.09
+baseline_s0,baseline,0.4,0.871,0.846,0.658,0.74,0.05
+baseline_s1,baseline,0.45,0.867,0.817,0.726,0.769,0.14
+baseline_s2,baseline,0.45,0.86,0.812,0.667,0.732,0.05
+strong_color_s0,strong_color,0.6,0.856,0.826,0.607,0.7,0.0
+strong_color_s1,strong_color,0.45,0.857,0.847,0.615,0.713,0.05
+strong_color_s2,strong_color,0.5,0.842,0.787,0.598,0.68,0.05
+strong_geom_s0,strong_geom,0.2,0.881,0.641,0.701,0.669,0.09
+strong_geom_s1,strong_geom,0.3,0.868,0.448,0.658,0.533,0.82
+strong_geom_s2,strong_geom,0.4,0.854,0.806,0.709,0.755,0.09
+strong_s0,strong,0.3,0.865,0.643,0.692,0.667,0.23
+strong_s1,strong,0.15,0.864,0.563,0.684,0.618,0.36
+strong_s2,strong,0.3,0.849,0.646,0.701,0.672,0.14
