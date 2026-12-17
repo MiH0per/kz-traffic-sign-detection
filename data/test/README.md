@@ -3,7 +3,7 @@
 - 100 phone photos taken in Almaty on 15-16 December 2026 (winter, daylight and dusk).
 - 78 images contain at least one target sign, 22 images contain no target sign (negatives,
   including look-alike signs: underpass, bus stop, bicycle path, one-way, no entry).
-- Boxes (v1.1): 66 crossing, 53 parking (119 in total). In v1: 65 crossing, 52 parking.
+- Boxes: 65 crossing, 52 parking (117 in total).
 - Labeled by hand in makesense.ai, YOLO format, classes: 0 = crossing, 1 = parking.
 
 ## Labeling rules
@@ -20,10 +20,11 @@ with `scripts/resize_test.py`. Original photos are not published.
 
 This test set was committed and tagged `test-set-v1` before any model training.
 
-## Changelog
-- v1 (tag `test-set-v1`): original labels, frozen before training.
-- v1.1 (tag `test-set-v1.1`): label errors found during error analysis were corrected.
-  The labeling rules were not changed. Wrong class: IMG_20261215_144452 (crossing -> parking),
-  IMG_20261216_095642 (parking -> crossing). Missed signs added: IMG_20261215_143748 (crossing),
-  IMG_20261216_160524 (parking). All other boxes are unchanged.
-  Results are reported on both versions.
+## Known label errors (found during error analysis, not corrected)
+The test set is used exactly as frozen at tag `test-set-v1`; all reported results use it.
+During error analysis, 4 label errors were found:
+- wrong class: IMG_20261215_144452 (parking sign labeled as crossing),
+  IMG_20261216_095642 (crossing sign labeled as parking);
+- missed signs: IMG_20261215_143748 (one crossing), IMG_20261216_160524 (one parking).
+The labels were not changed. These errors make the measured mAP slightly lower than the true one.
+Tag `test-set-v1.1` only records this analysis and is not used for any result.
