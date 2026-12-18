@@ -180,9 +180,9 @@ python scripts/box_size_analysis.py
   the weights from the release and shows the detections; change `IMAGE` to any new photo and
   `CONF` to another threshold.
 
-**Experiment log notes.** `experiments/log.csv` has one row per finished run (15 runs).
+**Experiment log notes.** `experiments/log.csv` has one row per run: 15 finished runs and 1 failed run (column `status`).
 One run failed: `strong_color_s0` on Colab was stopped before the end by the Colab GPU usage limit;
-it was repeated from the start on Kaggle (the logged run). The unfinished run is not used. The `test_*` columns in `log.csv` were
+it was repeated from the start on Kaggle. The failed run is in the log as `strong_color_s0_interrupted` (37 of 60 epochs) and is not used. The `test_*` columns in `log.csv` were
 computed automatically by Ultralytics at training time and are not used for any choice or reported
 number; all reported test numbers are recomputed from the saved predictions on `test-set-v1`.
 
